@@ -1,1 +1,1 @@
-<footer>
+Это документация _Фронтед-части_ проекта по парсингу машин. [Главная страница](https://github.com/HROMAYAKOZA/Car-parser-project-back/wiki)
